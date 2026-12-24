@@ -10,7 +10,7 @@ Réponses à l'utilisateur : en français.
 - `index.html` : version française.
 - `en/index.html` : version anglaise. Même page, textes traduits, chemins en `../img/`.
   Toute modification de mise en page doit être faite dans les deux fichiers.
-- `img/` : logos (`cyberdeck.svg`, `halo.svg`) et captures (`cyberdeck.webp`, `halo.webp`, `halo-en.webp`).
+- `img/` : logos (`cyberdeck.svg`, `halo.svg`) et captures (`cyberdeck.webp`, `halo.webp`). Les deux langues utilisent les mêmes images.
 - `og.jpg` : image d'aperçu des liens (1200 × 630).
 
 ## Design
