@@ -18,7 +18,7 @@ html{scroll-behavior:smooth}
 body{background:#06080b;color:var(--tx);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
 a{color:inherit}
 /* ---------- barre de choix de mise en page ---------- */
-.mode{position:fixed;top:16px;right:16px;z-index:50;display:flex;padding:4px;border-radius:99px;background:rgba(12,16,20,.7);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 0 0 1px rgba(255,255,255,.1) inset}
+.mode{position:absolute;top:16px;right:16px;z-index:50;display:flex;padding:4px;border-radius:99px;background:rgba(12,16,20,.7);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 0 0 1px rgba(255,255,255,.1) inset}
 .mode a{text-decoration:none;display:inline-flex;align-items:center;font:600 14px Inter,sans-serif;color:var(--dim);background:none;border:0;padding:10px 16px;border-radius:99px;cursor:pointer;min-height:40px;transition:color .4s,background .4s}
 .mode a[aria-current]{color:#06231C;background:linear-gradient(90deg,var(--cy),var(--mint))}
 .mode a:focus-visible{outline:2px solid var(--mint);outline-offset:2px}
@@ -139,7 +139,9 @@ body.stack .cd .grid{-webkit-mask:linear-gradient(transparent,#000 40%,transpare
 .rv{opacity:0;transform:translateY(40px);filter:blur(8px);transition:opacity 1.2s var(--ease),transform 1.2s var(--ease),filter 1.2s var(--ease)}
 .rv.in{opacity:1;transform:none;filter:none}
 body.side .rv{opacity:1;transform:none;filter:none}
-footer{padding:56px 20px 40px;text-align:center;color:#7d8a92;font-size:14px;background:var(--h2)}
+footer .dot{display:block;width:10px;height:10px;margin:0 auto 14px;border-radius:50%;background:conic-gradient(var(--cy),var(--mint),var(--cy))}
+footer p+p{margin-top:4px}
+footer{line-height:1.6;padding:56px 20px 40px;text-align:center;color:#7d8a92;font-size:14px;background:var(--h2)}
 body.side footer{background:linear-gradient(90deg,var(--c1),var(--c2) 28%,var(--h1) 72%,var(--h2))}
 @media(max-width:760px){body.side footer{background:var(--h2)}}
 @media(max-width:760px){.ha .inner{padding-top:4vh!important}body.side .duo{flex-direction:column;height:auto;background:linear-gradient(180deg,var(--c1) 0%,var(--c2) 38%,#0b1a1f 50%,var(--h1) 62%,var(--h2) 100%)}#intro:after{opacity:1}body.side .melt{display:block;height:8vh;position:relative}body.side .p{min-height:auto}body.side .seam{display:none}body.side .duo:hover .p{filter:none}.brand span{display:none}}
@@ -147,7 +149,6 @@ body.side footer{background:linear-gradient(90deg,var(--c1),var(--c2) 28%,var(--
 </style>
 </head>
 <body class="stack">
-<div class="brand"><i></i><span>Djoneb Studio</span></div>
 <nav class="mode" aria-label="Langue"><a href="./" aria-current="page" lang="fr">FR</a><a href="en/" lang="en">EN</a></nav>
 
 <section id="intro">
@@ -188,7 +189,7 @@ body.side footer{background:linear-gradient(90deg,var(--c1),var(--c2) 28%,var(--
   <div class="phone rv"><img src="img/halo.webp" alt="Écran d'accueil de Halo"></div>
  </article>
 </section>
-<footer>© Djoneb Studio · Fait en Belgique</footer>
+<footer><i class="dot"></i><p>Imaginé et conçu par Djoneb Studio</p><p>Réalisé avec Claude (Anthropic)</p><p>Nom de domaine fourni par Simon Lacroix</p></footer>
 
 <script>
 {
