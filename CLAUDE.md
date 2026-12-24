@@ -22,4 +22,4 @@ Réponses à l'utilisateur : en français.
 ## Publication
 `.github/workflows/pages.yml` met le site en ligne (GitHub Pages) à chaque push sur `main`.
 Les fichiers de travail (`CLAUDE.md`, `README.md`, `.github`) ne sont pas publiés.
-Quand une adresse personnalisée sera choisie : ajouter le fichier `CNAME` et mettre à jour les balises `canonical`, `hreflang` et `og:image` des deux pages.
+Adresse : https://djoneb-studio.eu1z.com (fichier `CNAME`). Les balises `canonical`, `hreflang` et `og:image` des deux pages utilisent cette adresse.
